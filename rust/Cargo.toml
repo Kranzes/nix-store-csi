@@ -27,14 +27,14 @@ httpdate = "1.0.3"
 humantime = "2"
 inotify = "0.11.5"
 # With huge pages, mimalloc held several times the memory and was no faster.
-mimalloc = { version = "0.1.52", features = ["no_thp"] }
+mimalloc = { version = "3.7.3", features = ["no_thp"] }
 # Only for credentials and S3 signatures. Requests go through reqwest.
 object_store = { version = "0.14.2", default-features = false, features = ["aws", "gcp"] }
 rust-netrc = "0.1.2"
 percent-encoding = "2.3.2"
 prost = "0.14"
 prost-types = { version = "0.14", default-features = false }
-quick-xml = { version = "0.42.0", features = ["serialize"] }
+quick-xml = { version = "0.43.0", features = ["serialize"] }
 rayon = "1.12.0"
 reqwest = { version = "0.13.5", default-features = false, features = ["rustls", "http2", "stream", "hickory-dns"] }
 rustix = { version = "1.1.6", features = ["fs", "mount", "process"] }
@@ -50,7 +50,7 @@ tonic-prost = "0.14"
 tracing = "0.1.44"
 tracing-subscriber = { version = "0.3.23", default-features = false, features = ["fmt", "json", "tracing-log"] }
 url = "2.5.8"
-walkdir = "2.5"
+walkdir = "3.1"
 prometheus-client = "0.26.0"
 hyper = { version = "1.12.0", features = ["server", "http1"] }
 hyper-util = { version = "0.1.21", features = ["tokio"] }
@@ -58,7 +58,7 @@ http-body-util = "0.1.5"
 landlock = "0.4.7"
 hickory-resolver = { version = "0.26", default-features = false, features = ["tokio", "system-config"] }
 lru = "0.19.0"
-serde-saphyr = { version = "2.2.0", default-features = false, features = ["deserialize"] }
+serde-saphyr = { version = "3.2.0", default-features = false, features = ["deserialize"] }
 
 [lints.clippy]
 pedantic = { level = "warn", priority = -1 }
